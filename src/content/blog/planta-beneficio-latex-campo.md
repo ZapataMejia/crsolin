@@ -32,13 +32,13 @@ La transformar látex de campo en caucho seco, nos permite producir cauchos espe
 5. **Triturado y lavado.** Se reduce tamaño y se retira suero. Agua y efluentes son tratados.
 6. **Laminado o granulado.** Molino o granulador, con lavado final.
 7. **Secado.** Secador con control de temperatura y humedad.
-8. **Prensado y empaque.** Pacas con meso y medias estándar internacional, identificación y almacenamiento (Trazabilidad del producto).
+8. **Prensado y empaque.** Pacas con peso y medias estándar internacional, identificación y almacenamiento (Trazabilidad del producto).
 
 ## Lo que no se ve en el diagrama de equipos
 
 Una planta de beneficio no es solo el tren. Hay tres soportes que, si faltan, el proceso no sostiene el turno:
 
-- **Laboratorio.** TSC, DRC, pH, humedad y control del caucho. Sin laboratorio, se opera de memoria.
+- **Laboratorio.** TSC, DRC, pH, humedad y control del caucho. Sin laboratorio, no se opera de memoria.
 - **Agua y efluentes.** Recirculación y tratamiento de las aguas de lavado y del suero. El beneficio de látex produce efluente que son tratados.
 - **Seguridad y ambiente.** Manejo de ácido, amoníaco, ventilación y EPP.
 

@@ -27,7 +27,7 @@ export function ClientesSection() {
                 <figure className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1a56a0] hover:shadow-md">
                   <span className="absolute left-0 top-0 h-1 w-0 bg-[#1a56a0] transition-all duration-300 group-hover:w-full" />
                   <div
-                    className="grid h-28 w-full place-items-center px-5 py-4 sm:h-32 lg:h-36"
+                    className="grid h-16 w-full place-items-center px-4 py-2.5 sm:h-20"
                     style={{
                       colorScheme: item.tone === "dark" ? "only dark" : "only light",
                       backgroundColor: item.tone === "dark" ? "#1c1c1c" : "#ffffff",
@@ -45,18 +45,18 @@ export function ClientesSection() {
                         height={item.height}
                         loading="lazy"
                         decoding="async"
-                        className="block h-16 w-auto max-w-[80%] object-contain sm:h-20 lg:h-24"
+                        className="block h-auto max-h-8 w-auto max-w-[68%] object-contain sm:max-h-10"
                       />
                     ) : (
                       <div className="px-3 text-center">
                         <p
-                          className="text-sm font-bold leading-tight tracking-tight sm:text-base"
+                          className="text-xs font-bold leading-tight tracking-tight sm:text-sm"
                           style={{ color: "#0a325c" }}
                         >
                           Grupo Etherea
                         </p>
                         <p
-                          className="mt-1 text-xs font-semibold uppercase tracking-widest"
+                          className="mt-0.5 text-[10px] font-semibold uppercase tracking-widest sm:text-xs"
                           style={{ color: "#1a56a0" }}
                         >
                           S.A.S.
