@@ -27,8 +27,9 @@ export function ClientesSection() {
                 <figure className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1a56a0] hover:shadow-md">
                   <span className="absolute left-0 top-0 h-1 w-0 bg-[#1a56a0] transition-all duration-300 group-hover:w-full" />
                   <div
-                    className="grid h-36 w-full place-items-center px-6 py-5 sm:h-40 lg:h-44"
+                    className="grid h-28 w-full place-items-center px-5 py-4 sm:h-32 lg:h-36"
                     style={{
+                      colorScheme: item.tone === "dark" ? "only dark" : "only light",
                       backgroundColor: item.tone === "dark" ? "#1c1c1c" : "#ffffff",
                       boxShadow:
                         item.tone === "dark"
@@ -44,12 +45,12 @@ export function ClientesSection() {
                         height={item.height}
                         loading="lazy"
                         decoding="async"
-                        className="block h-20 w-auto max-w-[88%] object-contain sm:h-24 lg:h-28"
+                        className="block h-16 w-auto max-w-[80%] object-contain sm:h-20 lg:h-24"
                       />
                     ) : (
                       <div className="px-3 text-center">
                         <p
-                          className="text-base font-bold leading-tight tracking-tight sm:text-lg"
+                          className="text-sm font-bold leading-tight tracking-tight sm:text-base"
                           style={{ color: "#0a325c" }}
                         >
                           Grupo Etherea
