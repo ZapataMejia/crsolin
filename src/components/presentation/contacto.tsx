@@ -15,7 +15,7 @@ export function ContactoSection() {
               <h2 className="mb-4 text-3xl font-bold text-white md:text-4xl">
                 Hablemos de tu proyecto
               </h2>
-              <p className="mb-8 text-lg text-gray-400 leading-relaxed">
+              <p className="mb-8 text-lg leading-relaxed text-white/70">
                 Cotizaciones sin compromiso. Cuéntanos qué necesitas y te
                 asesoramos con la mejor solución para tu proceso industrial.
               </p>
@@ -52,9 +52,9 @@ export function ContactoSection() {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white group-hover:text-white">WhatsApp</p>
-                  <p className="text-sm text-gray-400">+57 311 360 84 91</p>
+                  <p className="text-sm text-white/70">+57 311 360 84 91</p>
                 </div>
-                <svg className="ml-auto h-5 w-5 text-gray-600 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg className="ml-auto h-5 w-5 text-white/40 transition-colors group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75" />
                 </svg>
               </a>
@@ -68,9 +68,9 @@ export function ContactoSection() {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white">Teléfono</p>
-                  <p className="text-sm text-gray-400">311 360 84 91</p>
+                  <p className="text-sm text-white/70">311 360 84 91</p>
                 </div>
-                <svg className="ml-auto h-5 w-5 text-gray-600 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg className="ml-auto h-5 w-5 text-white/40 transition-colors group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75" />
                 </svg>
               </a>
@@ -84,9 +84,9 @@ export function ContactoSection() {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white">Correo electrónico</p>
-                  <p className="text-sm text-gray-400">info@crsolin.com</p>
+                  <p className="text-sm text-white/70">info@crsolin.com</p>
                 </div>
-                <svg className="ml-auto h-5 w-5 text-gray-600 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg className="ml-auto h-5 w-5 text-white/40 transition-colors group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75" />
                 </svg>
               </a>

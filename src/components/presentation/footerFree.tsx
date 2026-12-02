@@ -24,9 +24,9 @@ export function Footer() {
           <div className="flex flex-col items-center gap-8 md:flex-row md:justify-between">
             <div className="text-center md:max-w-sm md:text-left">
               <p className="mb-1 text-base font-bold text-white">{SITE.name}</p>
-              <p className="text-sm font-medium text-gray-300">{SITE.person}</p>
-              <p className="mt-1 text-sm text-gray-500">{SITE.role}</p>
-              <p className="text-sm text-gray-500">{SITE.city}</p>
+              <p className="text-sm font-medium text-white/80">{SITE.person}</p>
+              <p className="mt-1 text-sm text-white/60">{SITE.role}</p>
+              <p className="text-sm text-white/60">{SITE.city}</p>
             </div>
 
             <div className="flex flex-wrap justify-center gap-6 text-sm">
@@ -34,7 +34,7 @@ export function Footer() {
                 <a
                   key={item.href}
                   href={item.href}
-                  className="text-gray-500 transition-colors hover:text-white"
+                  className="text-white/60 transition-colors hover:text-white"
                 >
                   {item.label}
                 </a>
@@ -46,14 +46,14 @@ export function Footer() {
                 href={SITE.whatsapp}
                 target="_blank"
                 rel="noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-800 text-gray-400 transition-colors hover:bg-green-600 hover:text-white"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white/70 transition-colors hover:bg-green-600 hover:text-white"
                 aria-label="WhatsApp"
               >
                 <WhatsAppIcon className="h-5 w-5" />
               </a>
               <a
                 href={`mailto:${SITE.email}`}
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-gray-400 transition-colors hover:bg-[#1A56A0] hover:text-white"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white/70 transition-colors hover:bg-[#1A56A0] hover:text-white"
                 aria-label="Email"
               >
                 <EnvelopeIcon className="h-5 w-5" />
@@ -64,7 +64,7 @@ export function Footer() {
           <hr className="my-8 border-white/10" />
 
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
-            <p className="text-center text-xs text-gray-600 sm:text-left">
+            <p className="text-center text-xs text-white/50 sm:text-left">
               &copy; {YEAR} {SITE.name}. Todos los derechos reservados. |{" "}
               {SITE.email} | +57 {SITE.phoneDisplay}
             </p>
